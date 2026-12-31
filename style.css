@@ -6,7 +6,8 @@
   --text: #1a1915;      /* main text */
   --muted: #6d685e;     /* secondary text (dates, captions) */
   --line: #d8d3c8;      /* divider lines */
-   --font: "Helvetica Neue", Helvetica, Arial, sans-serif;/*--font: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;*/
+   --font: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+   /*--font: "Helvetica Neue", Helvetica, Arial, sans-serif;--font: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;*/
 }
 
 body{
